@@ -23,17 +23,15 @@ Hey, I’m **Kim**. I’m a student learning web development. I like making web 
 
 <img src="./assets/stack.svg" width="242" alt="HTML5, CSS3, JavaScript, Java, and Python" />
 
-<details>
-  <summary><img src="./assets/notebook-cover.svg" width="470" alt="Café notebook · Sketch, build, polish" /></summary>
+<p>
+  <picture><img src="./assets/notebook-cover.svg" width="470" alt="Café notebook · Sketch, build, polish" /></picture><br />
+  <picture><img src="./assets/notebook-page.svg" width="470" alt="Sketch. Figure out what the page needs and how it should feel. Build. Turn the idea into something I can click and try. Polish. Check it on a smaller screen and fix the bits that feel off." /></picture>
+</p>
 
-  <img src="./assets/notebook-page.svg" width="470" alt="Sketch. Figure out what the page needs and how it should feel. Build. Turn the idea into something I can click and try. Polish. Check it on a smaller screen and fix the bits that feel off." />
-</details>
-
-<details>
-  <summary><img src="./assets/cookie-cover.svg" width="470" alt="Fortune cookie · A little joke for your coffee break" /></summary>
-
-  <img src="./assets/cookie-slip.svg" width="470" alt="Why did the developer go broke? Because they used up all their cache." />
-</details>
+<p>
+  <picture><img src="./assets/cookie-cover.svg" width="470" alt="Fortune cookie · A little joke for your coffee break" /></picture><br />
+  <picture><img src="./assets/cookie-slip.svg" width="470" alt="Why did the developer go broke? Because they used up all their cache." /></picture>
+</p>
 
 ## 🐍 Contribution garden
 

@@ -6,5 +6,5 @@
   <text x="82" y="51" font-family="system-ui,sans-serif" font-size="12" fill="#653e39">A little joke for your coffee break</text>
   <path d="M357 36h56" stroke="#653e39" stroke-dasharray="2 6" opacity=".45"/>
   <circle cx="435" cy="36" r="17" fill="#fff5e5" />
-  <path d="M430 36h10m-5-5v10" stroke="#653e39" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M435 28l7 8-7 8-7-8z" stroke="#653e39" stroke-width="1.8" stroke-linecap="round"/>
 </svg>
