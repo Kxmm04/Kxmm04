@@ -1,16 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 54">
-  <defs>
-    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#a86750" opacity=".30"/></pattern>
-    <clipPath id="strip"><rect width="960" height="54" rx="14"/></clipPath>
-  </defs>
-  <g clip-path="url(#strip)">
-    <rect width="960" height="54" fill="#f5dbbf"/>
-    <rect width="960" height="54" fill="url(#dots)"/>
-    <path d="M0 43C150 25 257 56 407 38s253-29 388-10 165 1 165 1v25H0z" fill="#a86750" opacity=".18"/>
-    <path d="M67 27h809" stroke="#a86750" stroke-dasharray="2 8" stroke-opacity=".55"/>
-    <circle cx="31" cy="27" r="18" fill="#fff8eb"/>
-    <g transform="translate(19 15)" stroke="#a86750" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zm13 1h2a2 2 0 0 1 0 4h-2M2 21h19M8 5V3m5 2V2"/></g>
-    <path d="M915 15q1 12 12 12-11 0-12 12 0-12-12-12 12 0 12-12z" fill="#a86750"/>
-    <circle cx="934" cy="15" r="2.5" fill="#a86750"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="226" viewBox="0 0 470 226">
+  <defs><pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#a36a50" opacity=".24"/></pattern></defs>
+  <rect x="1" y="1" width="468" height="224" rx="17" fill="#fff1dc" stroke="#d7a98e"/>
+  <rect x="11" y="11" width="448" height="204" rx="11" fill="none" stroke="#c49177" stroke-dasharray="2 5"/>
+  <rect x="357" y="13" width="100" height="67" rx="10" fill="url(#dots)"/>
+  <text x="28" y="39" fill="#875243" font-family="monospace" letter-spacing="2" font-size="11">COFFEE &amp; CODE</text>
+  <text x="27" y="80" fill="#4b342b" font-family="Georgia, serif" font-size="34" font-weight="bold">Hey, I’m Kim.</text>
+  <text x="28" y="106" fill="#5b4035" font-family="system-ui, sans-serif" font-size="14">
+    <tspan x="28">I’m a student learning web development.</tspan>
+    <tspan x="28" dy="21">I like building pages and trying little interactions.</tspan>
+  </text>
+  <g transform="translate(382 27)">
+    <ellipse cx="22" cy="37" rx="29" ry="5" fill="#d5ac91"/>
+    <path d="M38 12q20-4 13 12-3 5-15 5" fill="none" stroke="#a76c54" stroke-width="4"/>
+    <path d="M1 9h40l-3 17Q36 37 21 37T4 26Z" fill="#c68668"/>
+    <ellipse cx="21" cy="9" rx="20" ry="6" fill="#8a5441" stroke="#e2b193" stroke-width="3"/>
+    <path d="M14 9q4-3 7 0 4-3 8 0l-8 3Z" fill="#fff0d6"/>
   </g>
+  <rect x="27" y="151" width="416" height="47" rx="10" fill="#e8ead5"/>
+  <path d="M45 183v-12m0 7q-12 0-12-11 12 0 12 10m0 0q0-12 12-12 0 11-12 12" fill="none" stroke="#5c734e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="67" y="171" fill="#384935" font-family="Georgia, serif" font-size="14" font-weight="bold">On the desk today</text>
+  <text x="67" y="188" fill="#384935" font-family="system-ui, sans-serif" font-size="12">Learning frontend · Building small web experiments</text>
 </svg>

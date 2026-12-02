@@ -3,25 +3,17 @@
 <img src="./assets/cafe.svg" width="100%" alt="Coffee &amp; Code with Kim. A cup of coffee steams beside a laptop showing code." />
 
 <a href="https://github.com/Kxmm04?tab=repositories"><img src="./assets/link-projects.svg" width="170" alt="View projects" /></a>&nbsp;
-<a href="#-contribution-garden"><img src="./assets/link-garden.svg" width="170" alt="Jump to the snake" /></a>
+<a href="#-contribution-garden"><img src="./assets/link-garden.svg" width="170" alt="Find the snake" /></a>
 
 </div>
 
-## ☕ Pull up a chair
+<p>
+  <picture><img src="./assets/section-about.svg" width="470" alt="Hey, I’m Kim. I’m a student learning web development. I like building pages and trying little interactions. On the desk today: learning frontend and building small web experiments." /></picture>
+</p>
 
-<img src="./assets/section-about.svg" width="100%" alt="" />
-
-Hey, I’m **Kim**. I’m a student learning web development. I like making web pages, playing with their layouts, and seeing what happens when I add a little interaction.
-
-> 🌱 **On the desk today**
->
-> Learning frontend · Building small web experiments · Taking coffee breaks
-
-## 🎨 What I build with
-
-<img src="./assets/section-stack.svg" width="100%" alt="" />
-
-<img src="./assets/stack.svg" width="242" alt="HTML5, CSS3, JavaScript, Java, and Python" />
+<p>
+  <picture><img src="./assets/section-stack.svg" width="470" alt="What I build with: HTML5, CSS3, JavaScript, Java, and Python." /></picture>
+</p>
 
 <p>
   <picture><img src="./assets/notebook-cover.svg" width="470" alt="Café notebook · Sketch, build, polish" /></picture><br />
