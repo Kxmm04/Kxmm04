@@ -1,27 +1,49 @@
-<img src="./terminal.svg" width="100%" alt="Kim • Student and Web Developer" />
+<div align="center">
 
-## `~/about`
+<img src="./assets/cafe.svg" width="100%" alt="Coffee &amp; Code with Kim. A cup of coffee steams beside a laptop showing code." />
 
-I’m Kim, a student exploring frontend development. I build websites, experiment with HTML, CSS, and JavaScript, and share my projects here.
+[Browse my projects ↗](https://github.com/Kxmm04?tab=repositories) · [See what I’ve been up to ↘](#-contribution-garden)
 
-![Terminal typing animation](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2200&pause=1200&color=239C92&width=520&lines=%24+git+switch+-c+frontend-experiment;%24+code+.)
+</div>
 
-## `~/stack`
+## ☕ Pull up a chair
 
-| Web | Languages | Toolkit |
-| --- | --- | --- |
-| HTML · CSS · JavaScript | Java · Python | Git · GitHub · VS Code |
+Hey, I’m **Kim**. I’m a student learning web development. I like making web pages, playing with their layouts, and seeing what happens when I add a little interaction.
 
-## `~/activity/snake`
+<table>
+  <tr>
+    <td><strong>🌱 Learning</strong><br />Frontend development</td>
+    <td><strong>🛠️ Making</strong><br />Websites and small experiments</td>
+    <td><strong>☕ Taking breaks</strong><br />One sip at a time</td>
+  </tr>
+</table>
+
+## 🎨 What I build with
+
+<img src="./assets/stack.svg" width="242" alt="HTML5, CSS3, JavaScript, Java, and Python" />
+
+<details>
+  <summary>📓 Open my notebook</summary>
+
+- **Sketch** · Figure out what the page needs and how it should feel.
+- **Build** · Turn the idea into something I can click and try.
+- **Polish** · Check it on a smaller screen and fix the bits that feel off.
+
+</details>
+
+<details>
+  <summary>🍪 A little joke for your coffee break</summary>
+
+**Why did the developer go broke?**
+
+Because they used up all their cache.
+
+</details>
+
+## 🐍 Contribution garden
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kxmm04/Kxmm04/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kxmm04/Kxmm04/output/github-contribution-grid-snake.svg" />
   <img src="https://raw.githubusercontent.com/Kxmm04/Kxmm04/output/github-contribution-grid-snake-dark.svg" width="100%" alt="An animated snake collects squares on Kim’s GitHub contribution grid." />
 </picture>
-
-## `~/activity/commits`
-
-![Kim’s contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=Kxmm04&bg_color=0b131c&color=abbed0&line=74ede3&point=c3f7f3&area=true&area_color=235463&hide_border=true&hide_title=true)
-
-[Browse my repositories ↗](https://github.com/Kxmm04?tab=repositories)

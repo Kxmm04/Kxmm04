@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" role="img" aria-labelledby="title">
+  <title id="title">Coffee &amp; Code with Kim</title>
+  <defs>
+    <linearGradient id="paper" x2="100%" y2="100%"><stop stop-color="#fff3df"/><stop offset="1" stop-color="#ecc6af"/></linearGradient>
+    <linearGradient id="screen" x2="100%" y2="100%"><stop stop-color="#344642"/><stop offset="1" stop-color="#23332f"/></linearGradient>
+    <linearGradient id="cup"><stop stop-color="#fff4e0"/><stop offset="1" stop-color="#d5a681"/></linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#875e4e" opacity=".16"/></pattern>
+    <clipPath id="edge"><rect width="960" height="290" rx="22"/></clipPath>
+    <style>
+      @keyframes steam {0%{opacity:0;transform:translateY(6px)}30%{opacity:.8}100%{opacity:0;transform:translateY(-15px)}}
+      @keyframes blink {50%{opacity:.12}}
+      @media (prefers-reduced-motion:no-preference) {
+        .steam{animation:steam 3.6s ease-out infinite}
+        .steam + .steam{animation-delay:1.2s}
+        .cursor{animation:blink 1.6s steps(1) infinite}
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="960" height="290" fill="url(#paper)"/>
+    <rect width="960" height="290" fill="url(#dots)"/>
+    <circle cx="769" cy="119" r="102" fill="#e4ad8c" opacity=".42"/>
+    <path d="M544 221h416v69H544z" fill="#bd846c" opacity=".26"/>
+    <path d="M544 221h416" stroke="#a46e59" stroke-opacity=".4"/>
+    <path d="M534 45v196" stroke="#966b59" stroke-opacity=".4" stroke-dasharray="2 6"/>
+    <g fill="#63483e">
+      <text x="56" y="68" font-family="monospace" font-size="17" letter-spacing="3">@KXMM04</text>
+      <text x="53" y="140" font-family="Georgia, serif" font-size="61" font-weight="bold" fill="#342720">Coffee &amp; Code</text>
+      <text x="57" y="188" font-family="Georgia, serif" font-size="28" font-style="italic">with Kim</text>
+      <text x="57" y="235" font-family="sans-serif" font-size="18">Student · Web developer · Always learning</text>
+    </g>
+    <ellipse cx="748" cy="240" rx="151" ry="11" fill="#734834" opacity=".16"/>
+    <rect x="639" y="87" width="182" height="126" rx="12" fill="#5f4944"/>
+    <rect x="638" y="80" width="177" height="126" rx="12" fill="#3c302f" stroke="#876f67" stroke-width="2"/>
+    <rect x="648" y="90" width="157" height="106" rx="6" fill="url(#screen)"/>
+    <g fill="none" stroke-linecap="round" stroke-width="4">
+      <path d="M664 116h37m10 0h23m-58 15h41m-41 31h44m-56 14h23" stroke="#ecc6af"/>
+      <path d="M664 131h2m10 15h24m10 0h29m-11 16h16" stroke="#b7d5ac"/>
+    </g>
+    <rect class="cursor" x="752" y="158" width="8" height="8" fill="#fff0d6"/>
+    <path d="M639 201h181l27 23-12 8H610l-9-8z" fill="#807371"/>
+    <path d="M639 201h181l27 23H601z" fill="#e0c4af"/>
+    <path d="M698 217h55" stroke="#aa8c7a" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="853" cy="232" rx="53" ry="10" fill="#986855"/>
+    <ellipse cx="853" cy="229" rx="53" ry="10" fill="#f9d9b7"/>
+    <path d="M881 189c35-9 33 27 1 28" fill="none" stroke="#be8e6b" stroke-width="10"/>
+    <path d="M818 181h69l-5 31q-3 17-30 17t-29-17z" fill="url(#cup)"/>
+    <ellipse cx="852.5" cy="181" rx="34.5" ry="10" fill="#fff0da"/>
+    <ellipse cx="852.5" cy="181" rx="29" ry="6.5" fill="#825242"/>
+    <path d="M843 181q5-4 9-1 5-3 10 1l-10 3z" fill="#f3c89c"/>
+    <g fill="none" stroke="#906552" stroke-width="3" stroke-linecap="round" opacity=".55">
+      <path class="steam" d="M846 164c-14-12 10-15-2-27"/>
+      <path class="steam" d="M861 162c-9-11 12-14 5-26"/>
+    </g>
+  </g>
+</svg>
