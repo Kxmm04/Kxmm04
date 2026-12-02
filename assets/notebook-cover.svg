@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="72" viewBox="0 0 470 72">
+  <rect x="1" y="1" width="468" height="70" rx="16" fill="#f6e0c7" stroke="#593d32" stroke-opacity=".36"/>
+  <circle cx="41" cy="36" r="27" fill="#fff5e5" opacity=".85"/>
+  <g transform="translate(13 10) scale(.87)"><rect x="15" y="10" width="37" height="43" rx="6" fill="#b88369"/><rect x="12" y="7" width="36" height="43" rx="5" fill="#95624e"/><path d="M9 17h9m-9 9h9m-9 9h9m-9 9h9m8-24h13m-13 7h9m-9 7h11" stroke="#fff1d9" stroke-width="2" stroke-linecap="round"/></g>
+  <text x="81" y="32" font-family="Georgia,serif" font-weight="bold" font-size="22" fill="#593d32">Café notebook</text>
+  <text x="82" y="51" font-family="system-ui,sans-serif" font-size="12" fill="#593d32">Sketch, build, polish</text>
+  <path d="M357 36h56" stroke="#593d32" stroke-dasharray="2 6" opacity=".45"/>
+  <circle cx="435" cy="36" r="17" fill="#fff5e5" />
+  <path d="M430 36h10m-5-5v10" stroke="#593d32" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

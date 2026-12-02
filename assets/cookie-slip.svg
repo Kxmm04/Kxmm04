@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="129" viewBox="0 0 470 129">
+  <path d="M18 24h435v83H18z" fill="#e0c2a3"/>
+  <path d="M8 17h454v14a8 8 0 0 0 0 16v13a8 8 0 0 0 0 16v13a8 8 0 0 0 0 16v9H8v-9a8 8 0 0 0 0-16V76a8 8 0 0 0 0-16V47a8 8 0 0 0 0-16Z" fill="#fff3df" stroke="#d8b29c"/>
+  <path d="M77 27v77" stroke="#b98065" stroke-dasharray="2 5"/>
+  <g transform="translate(18 40) scale(.84)"><path d="M9 33c0-19 26-26 41-18 7 4 6 14-2 17l-8 3 3 13c-14 5-29-2-34-15Z" fill="#ce8b55"/><path d="M9 29c6 6 15 4 21-1 5-4 10-6 16-6m-16 6 11 16" fill="none" stroke="#8c523c" stroke-width="2.5" stroke-linecap="round"/><path d="m39 32 16-5 3 8-17 5" fill="#fff5dd"/></g>
+  <text x="95" y="48" fill="#8c5747" font-family="monospace" font-size="10" letter-spacing="2">COFFEE BREAK</text>
+  <text x="95" y="72" fill="#51342d" font-family="Georgia,serif" font-weight="bold" font-size="18">Why did the developer go broke?</text>
+  <text x="95" y="94" fill="#653e39" font-family="system-ui,sans-serif" font-size="13">Because they used up all their cache.</text>
+</svg>

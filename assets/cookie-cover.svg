@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="72" viewBox="0 0 470 72">
+  <rect x="1" y="1" width="468" height="70" rx="16" fill="#eed6ce" stroke="#653e39" stroke-opacity=".36"/>
+  <circle cx="41" cy="36" r="27" fill="#fff5e5" opacity=".85"/>
+  <g transform="translate(13 10) scale(.87)"><path d="M9 33c0-19 26-26 41-18 7 4 6 14-2 17l-8 3 3 13c-14 5-29-2-34-15Z" fill="#ce8b55"/><path d="M9 29c6 6 15 4 21-1 5-4 10-6 16-6m-16 6 11 16" fill="none" stroke="#8c523c" stroke-width="2.5" stroke-linecap="round"/><path d="m39 32 16-5 3 8-17 5" fill="#fff5dd"/></g>
+  <text x="81" y="32" font-family="Georgia,serif" font-weight="bold" font-size="22" fill="#653e39">Fortune cookie</text>
+  <text x="82" y="51" font-family="system-ui,sans-serif" font-size="12" fill="#653e39">A little joke for your coffee break</text>
+  <path d="M357 36h56" stroke="#653e39" stroke-dasharray="2 6" opacity=".45"/>
+  <circle cx="435" cy="36" r="17" fill="#fff5e5" />
+  <path d="M430 36h10m-5-5v10" stroke="#653e39" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

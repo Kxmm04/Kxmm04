@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="212" viewBox="0 0 470 212">
+  <defs><pattern id="lines" width="470" height="20" patternUnits="userSpaceOnUse"><path d="M0 19.5h470" stroke="#e9d4ba"/></pattern></defs>
+  <rect x="18" y="2" width="450" height="208" rx="15" fill="#fff5e2"/>
+  <rect x="29" y="10" width="427" height="191" rx="10" fill="url(#lines)"/>
+  <path d="M74 12v187" stroke="#e6b7a7"/>
+  <path d="M11 27h22M11 66h22M11 105h22M11 144h22M11 183h22" stroke="#9b6a55" stroke-width="5" stroke-linecap="round"/>
+  <g font-family="system-ui,sans-serif" fill="#593d32">
+  <circle cx="59" cy="31" r="12" fill="#e8c8a8"/>
+  <text x="59" y="35" text-anchor="middle" font-weight="bold" font-size="11">01</text>
+  <text x="85" y="35" font-family="Georgia,serif" font-size="18" font-weight="bold">Sketch</text>
+  <text x="85" y="54" font-size="13">Figure out what the page needs and how it should feel.</text>
+  <circle cx="59" cy="92" r="12" fill="#e8c8a8"/>
+  <text x="59" y="96" text-anchor="middle" font-weight="bold" font-size="11">02</text>
+  <text x="85" y="96" font-family="Georgia,serif" font-size="18" font-weight="bold">Build</text>
+  <text x="85" y="115" font-size="13">Turn the idea into something I can click and try.</text>
+  <circle cx="59" cy="153" r="12" fill="#e8c8a8"/>
+  <text x="59" y="157" text-anchor="middle" font-weight="bold" font-size="11">03</text>
+  <text x="85" y="157" font-family="Georgia,serif" font-size="18" font-weight="bold">Polish</text>
+  <text x="85" y="176" font-size="13">Check it on a smaller screen and fix the bits that feel off.</text>
+  </g>
+</svg>
