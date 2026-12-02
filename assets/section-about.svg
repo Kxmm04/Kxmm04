@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 54">
+  <defs>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#a86750" opacity=".30"/></pattern>
+    <clipPath id="strip"><rect width="960" height="54" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#strip)">
+    <rect width="960" height="54" fill="#f5dbbf"/>
+    <rect width="960" height="54" fill="url(#dots)"/>
+    <path d="M0 43C150 25 257 56 407 38s253-29 388-10 165 1 165 1v25H0z" fill="#a86750" opacity=".18"/>
+    <path d="M67 27h809" stroke="#a86750" stroke-dasharray="2 8" stroke-opacity=".55"/>
+    <circle cx="31" cy="27" r="18" fill="#fff8eb"/>
+    <g transform="translate(19 15)" stroke="#a86750" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zm13 1h2a2 2 0 0 1 0 4h-2M2 21h19M8 5V3m5 2V2"/></g>
+    <path d="M915 15q1 12 12 12-11 0-12 12 0-12-12-12 12 0 12-12z" fill="#a86750"/>
+    <circle cx="934" cy="15" r="2.5" fill="#a86750"/>
+  </g>
+</svg>

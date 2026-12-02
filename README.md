@@ -2,28 +2,29 @@
 
 <img src="./assets/cafe.svg" width="100%" alt="Coffee &amp; Code with Kim. A cup of coffee steams beside a laptop showing code." />
 
-[Browse my projects ↗](https://github.com/Kxmm04?tab=repositories) · [See what I’ve been up to ↘](#-contribution-garden)
+<a href="https://github.com/Kxmm04?tab=repositories"><img src="./assets/link-projects.svg" width="170" alt="View projects" /></a>&nbsp;
+<a href="#-contribution-garden"><img src="./assets/link-garden.svg" width="170" alt="Jump to the snake" /></a>
 
 </div>
 
 ## ☕ Pull up a chair
 
+<img src="./assets/section-about.svg" width="100%" alt="" />
+
 Hey, I’m **Kim**. I’m a student learning web development. I like making web pages, playing with their layouts, and seeing what happens when I add a little interaction.
 
-<table>
-  <tr>
-    <td><strong>🌱 Learning</strong><br />Frontend development</td>
-    <td><strong>🛠️ Making</strong><br />Websites and small experiments</td>
-    <td><strong>☕ Taking breaks</strong><br />One sip at a time</td>
-  </tr>
-</table>
+> 🌱 **On the desk today**
+>
+> Learning frontend · Building small web experiments · Taking coffee breaks
 
 ## 🎨 What I build with
+
+<img src="./assets/section-stack.svg" width="100%" alt="" />
 
 <img src="./assets/stack.svg" width="242" alt="HTML5, CSS3, JavaScript, Java, and Python" />
 
 <details>
-  <summary>📓 Open my notebook</summary>
+  <summary><strong>📓 Café notebook</strong> · Sketch, build, polish</summary>
 
 - **Sketch** · Figure out what the page needs and how it should feel.
 - **Build** · Turn the idea into something I can click and try.
@@ -32,7 +33,7 @@ Hey, I’m **Kim**. I’m a student learning web development. I like making web 
 </details>
 
 <details>
-  <summary>🍪 A little joke for your coffee break</summary>
+  <summary><strong>🍪 Fortune cookie</strong> · Open for a joke</summary>
 
 **Why did the developer go broke?**
 
@@ -41,6 +42,8 @@ Because they used up all their cache.
 </details>
 
 ## 🐍 Contribution garden
+
+<img src="./assets/section-garden.svg" width="100%" alt="" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kxmm04/Kxmm04/output/github-contribution-grid-snake-dark.svg" />
