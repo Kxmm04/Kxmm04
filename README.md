@@ -8,6 +8,33 @@ I’m a student exploring frontend development. I like experimenting with layout
 
 <picture><img src="./assets/stack.svg" width="242" alt="HTML5, CSS3, JavaScript, Java, and Python" /></picture>
 
+## Dev notes
+
+<picture><img src="./assets/dev-notes.svg" width="100%" alt="" /></picture>
+
+**Quick JavaScript puzzle** · What order do these lines print?
+
+```js
+console.log("01 · Start");
+setTimeout(() => console.log("02 · Timer"), 0);
+Promise.resolve().then(() => console.log("03 · Promise"));
+console.log("04 · End");
+```
+
+<details>
+  <summary><strong>Reveal the output</strong></summary>
+
+```text
+01 · Start
+04 · End
+03 · Promise
+02 · Timer
+```
+
+The two regular logs run first. The promise callback runs next as a microtask, then the timer runs as a task.
+
+</details>
+
 ## Contribution snake
 
 <picture>
