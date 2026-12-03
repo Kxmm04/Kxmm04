@@ -8,6 +8,12 @@ I’m a student exploring frontend development. I like experimenting with layout
 
 <picture><img src="./assets/stack.svg" width="242" alt="HTML5, CSS3, JavaScript, Java, and Python" /></picture>
 
+## Orbit Room
+
+Drag a 3D planet, switch its colors, and collect five stars hidden around it.
+
+**[Play Orbit Room ↗](https://kxmm04.github.io/Kxmm04/)**
+
 ## Dev notes
 
 <picture><img src="./assets/dev-notes.svg" width="100%" alt="" /></picture>

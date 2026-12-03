@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191b17">
+  <title>Orbit Room · Kim</title>
+  <link rel="stylesheet" href="./orbit.css">
+  <script type="module" src="./orbit.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="https://github.com/Kxmm04">← Kim’s GitHub</a>
+      <h1>Orbit Room</h1>
+      <p>Spin the planet. Find all five glowing stars.</p>
+    </header>
+    <section aria-label="3D planet game">
+      <div class="scene">
+        <canvas id="planet" tabindex="0" aria-label="3D planet. Use arrow keys to rotate and plus or minus to zoom." aria-describedby="help"></canvas>
+        <div id="stars" aria-label="Collectible stars"></div>
+        <output id="score" aria-live="polite">0 / 5 stars</output>
+      </div>
+      <div class="toolbar">
+        <button id="zoom-out" type="button" aria-label="Zoom out">−</button>
+        <button id="zoom-in" type="button" aria-label="Zoom in">+</button>
+        <button id="palette" type="button">Palette · Olive</button>
+        <button id="reset" type="button">Reset</button>
+      </div>
+      <p id="help">Drag or use the arrow keys to rotate. Focus the planet to scroll-zoom, or use + and −. Select a glowing star to collect it.</p>
+      <noscript>Enable JavaScript to play Orbit Room.</noscript>
+    </section>
+  </main>
+</body>
+</html>
