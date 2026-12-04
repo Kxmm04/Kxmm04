@@ -14,6 +14,8 @@ I’m a student exploring frontend development. I like experimenting with layout
 
 ## Orbit Room
 
+<picture><img src="./assets/orbit-preview.svg" width="100%" alt="An animated blue planet spins inside its orbital ring in Orbit Room." /></picture>
+
 Drag a 3D planet, switch its colors, and collect five stars hidden around it.
 
 <a href="https://kxmm04.github.io/Kxmm04/"><img src="./assets/nav-orbit.svg" width="126" alt="Play Orbit Room" /></a>
