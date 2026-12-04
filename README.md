@@ -1,22 +1,24 @@
-<picture><img src="./assets/kim-cover.svg" width="100%" alt="Kim · Student and web developer. An olive-green planet with a halftone pattern and an orbital ring." /></picture>
+<picture><img src="./assets/kim-cover.svg" width="100%" alt="Kim · Student and web developer. A blue ringed planet against a dark grid." /></picture>
 
-<p align="right"><a href="https://github.com/Kxmm04?tab=repositories"><strong>Explore my projects ↗</strong></a> &nbsp;·&nbsp; <a href="#contribution-snake"><strong>Find the snake ↓</strong></a></p>
+<p align="center">
+  <a href="https://github.com/Kxmm04?tab=repositories"><img src="./assets/nav-projects.svg" width="126" alt="Projects" /></a>
+  <a href="https://kxmm04.github.io/Kxmm04/"><img src="./assets/nav-orbit.svg" width="126" alt="Play Orbit Room" /></a>
+  <a href="#contribution-snake"><img src="./assets/nav-snake.svg" width="126" alt="Find the contribution snake" /></a>
+</p>
 
 ## Hey, I’m Kim.
 
 I’m a student exploring frontend development. I like experimenting with layouts and building small interactions that make a page feel alive.
 
-<picture><img src="./assets/stack.svg" width="242" alt="HTML5, CSS3, JavaScript, Java, and Python" /></picture>
+<picture><img src="./assets/stack.svg" width="342" alt="HTML5, CSS3, JavaScript, Java, Python, PHP, and Flutter" /></picture>
 
 ## Orbit Room
 
 Drag a 3D planet, switch its colors, and collect five stars hidden around it.
 
-**[Play Orbit Room ↗](https://kxmm04.github.io/Kxmm04/)**
+<a href="https://kxmm04.github.io/Kxmm04/"><img src="./assets/nav-orbit.svg" width="126" alt="Play Orbit Room" /></a>
 
 ## Dev notes
-
-<picture><img src="./assets/dev-notes.svg" width="100%" alt="" /></picture>
 
 **Quick JavaScript puzzle** · What order do these lines print?
 

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="126" height="44" viewBox="0 0 126 44">
+  <rect x="1" y="2" width="124" height="39" rx="10" fill="#b6d5fb" stroke="#d4e8ff"/>
+  <path d="M10 5l6 5-6 5zM2 10a8 8 0 1 0 16 0 8 8 0 1 0-16 0" transform="translate(11 11)" fill="none" stroke="#18273b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="37" y="26" fill="#18273b" font-family="system-ui,sans-serif" font-size="12" font-weight="650">Play Orbit</text>
+  <path d="M107 28l6-6m-6 0h6v6" fill="none" stroke="#18273b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

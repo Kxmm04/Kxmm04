@@ -1,34 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 350">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 304">
   <title>Kim · Student and web developer</title>
   <defs>
-    <pattern id="grain" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#d9df97" opacity=".3"/></pattern>
-    <linearGradient id="disc" x1="0%" y1="15%" x2="95%" y2="85%">
-      <stop stop-color="#e1e6a4"/><stop offset=".58" stop-color="#9ea961"/><stop offset="1" stop-color="#536036"/>
-    </linearGradient>
-    <clipPath id="artwork"><path d="M482 1H879V349H482Z"/></clipPath>
-    <clipPath id="moon"><circle cx="674" cy="165" r="122"/></clipPath>
+    <linearGradient id="background" x2="1" y2="1"><stop stop-color="#131b29"/><stop offset="1" stop-color="#1d2939"/></linearGradient>
+    <radialGradient id="planet" cx="34%" cy="28%" r="75%">
+      <stop stop-color="#eef8ff"/><stop offset=".34" stop-color="#a7c7eb"/><stop offset=".73" stop-color="#5f7fa7"/><stop offset="1" stop-color="#273a55"/>
+    </radialGradient>
+    <linearGradient id="ring"><stop stop-color="#7292c4" stop-opacity=".35"/><stop offset=".53" stop-color="#dbeafa"/><stop offset="1" stop-color="#9fbcdb" stop-opacity=".55"/></linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0v20" fill="none" stroke="#7791ad" stroke-opacity=".16"/></pattern>
+    <clipPath id="frame"><rect width="880" height="304" rx="19"/></clipPath>
+    <clipPath id="globe"><circle cx="680" cy="151" r="87"/></clipPath>
     <style>
-      @keyframes drift { 50% { transform: translateY(-6px); } }
-      @media (prefers-reduced-motion: no-preference) {
-        .glint { animation: drift 5s ease-in-out infinite; }
-      }
+      @keyframes pulse { 50% { opacity:.45; } }
+      @media (prefers-reduced-motion:no-preference) { .spark { animation:pulse 4s ease-in-out infinite; } }
     </style>
   </defs>
-  <rect x="1" y="1" width="878" height="348" fill="#191b17" stroke="#606849" stroke-width="2"/>
-  <path d="M21 47h838M21 302h838" stroke="#62694d"/>
-  <g clip-path="url(#artwork)">
-    <path d="M503 48h355v253H503z" fill="url(#grain)"/>
-    <circle cx="674" cy="165" r="122" fill="url(#disc)"/>
-    <g clip-path="url(#moon)">
-      <path d="M535 101c75-42 138 81 275 24m-275-9c75-42 138 81 275 24m-275-9c75-42 138 81 275 24m-275-9c75-42 138 81 275 24m-275-9c75-42 138 81 275 24m-275-9c75-42 138 81 275 24m-275-9c75-42 138 81 275 24m-275-9c75-42 138 81 275 24m-275-9c75-42 138 81 275 24" fill="none" stroke="#303621" stroke-width="2" opacity=".5"/>
-      <circle cx="674" cy="165" r="122" fill="url(#grain)" opacity=".6"/>
+  <g clip-path="url(#frame)">
+    <rect width="880" height="304" fill="url(#background)"/>
+    <path d="M485 0h395v304H485z" fill="url(#grid)"/>
+    <path d="M36 57h808M36 257h808" stroke="#839ab6" stroke-opacity=".4"/>
+    <path d="M485 58v198" stroke="#839ab6" stroke-opacity=".36" stroke-dasharray="2 6"/>
+    <ellipse cx="680" cy="154" rx="147" ry="39" transform="rotate(-24 680 154)" fill="none" stroke="#8caed8" stroke-opacity=".42"/>
+    <circle cx="680" cy="151" r="87" fill="url(#planet)"/>
+    <g clip-path="url(#globe)" stroke="#263a58" opacity=".38" fill="none">
+      <ellipse cx="680" cy="151" rx="42" ry="87" transform="rotate(-24 680 151)"/>
+      <ellipse cx="680" cy="151" rx="70" ry="87" transform="rotate(-24 680 151)"/>
+      <path d="M585 109q77 57 182-20m-185 48q78 57 197-22m-196 51q79 55 194-25m-190 50q78 54 192-24m-175 50q71 48 165-27"/>
     </g>
-    <ellipse cx="674" cy="172" rx="184" ry="46" transform="rotate(-25 674 172)" fill="none" stroke="#e0e8aa" stroke-width="1.5"/>
-    <path class="glint" d="M796 59q1 18 19 19-18 1-19 19-1-18-19-19 18-1 19-19Z" fill="#eff1c8"/>
-    <circle cx="553" cy="258" r="4" fill="#e4e8a7"/>
+    <path d="M-147 0a147 39 0 0 0 294 0" transform="translate(680 154) rotate(-24)" fill="none" stroke="url(#ring)" stroke-width="2"/>
+    <circle cx="550" cy="210" r="3" fill="#deeefe"/>
+    <path class="spark" d="M790 64q1 11 12 12-11 1-12 12-1-11-12-12 11-1 12-12z" fill="#e5f1ff"/>
+    <circle cx="819" cy="188" r="2" fill="#9bb8de"/>
+    <text x="36" y="37" fill="#a9c3df" font-family="monospace" font-size="13" letter-spacing="2">@KXMM04</text>
+    <text x="29" y="181" fill="#f0f6fd" font-family="Arial, sans-serif" font-size="119" font-weight="900" letter-spacing="-6">Kim</text>
+    <text x="37" y="221" fill="#c2d3e7" font-family="system-ui, sans-serif" font-size="23">Student &amp; web developer</text>
+    <path d="M37 277h25m-12-7v14" stroke="#a9c3df" stroke-width="1.4"/>
+    <path d="M844 272v12h-12" fill="none" stroke="#a9c3df" stroke-width="1.4"/>
   </g>
-  <text x="28" y="31" fill="#cdd3ad" font-family="monospace" font-size="13" letter-spacing="2.5">@KXMM04</text>
-  <text x="26" y="215" fill="#f3f0df" font-family="Arial, sans-serif" font-weight="900" font-size="160" letter-spacing="-11">KIM</text>
-  <text x="37" y="258" fill="#cdd3ad" font-family="Georgia,serif" font-style="italic" font-size="26">Student &amp; web developer</text>
-  <path d="M31 324h26m-13-9v18" stroke="#d9df97" stroke-width="1.5"/>
+  <rect x=".5" y=".5" width="879" height="303" rx="18.5" fill="none" stroke="#627791"/>
 </svg>
