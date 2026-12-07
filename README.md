@@ -8,7 +8,9 @@
 
 <picture><img src="./assets/heading-about.svg" width="100%" alt="About me" /></picture>
 
-Hey, I’m **Kim**. I’m learning frontend development by building small web experiments, from page layouts to interactive 3D.
+**Hey, I’m Kim. I’m a student who builds for the web.**
+
+I’m learning frontend by making things I’d want to play with, like animated pages and little browser games. I share what I build here on GitHub.
 
 <picture><img src="./assets/stack.svg" width="342" alt="HTML5, CSS3, JavaScript, Java, Python, PHP, and Flutter" /></picture>
 
