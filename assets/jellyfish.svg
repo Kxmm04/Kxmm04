@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="320" viewBox="0 0 880 320" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="252" viewBox="0 0 880 252" role="img">
   <title>A smiling lavender jellyfish floating among bubbles</title>
   <defs>
     <radialGradient id="water" cx="50%" cy="31%" r="68%">
@@ -14,7 +14,7 @@
       <circle cx="7" cy="12" r="1" fill="#b8dcff" opacity=".26"/>
       <circle cx="32" cy="34" r=".7" fill="#c8b5ff" opacity=".33"/>
     </pattern>
-    <clipPath id="frame"><path d="M12 1h856l11 11v296l-11 11H12L1 308V12z"/></clipPath>
+    <clipPath id="frame"><path d="M12 1h856l11 11v228l-11 11H12L1 240V12z"/></clipPath>
     <style>
       @keyframes float { 50% { transform:translateY(-12px); } }
       @keyframes sway { 50% { transform:skewX(10deg); } }
@@ -30,10 +30,11 @@
     </style>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="880" height="320" fill="url(#water)"/>
-    <rect width="880" height="320" fill="url(#plankton)"/>
-    <path d="M0 285q150-32 298-4t286-4 296 6v37H0Z" fill="#171d36" opacity=".62"/>
-    <path d="M0 306q150-29 274-7t292-5 314 0v26H0Z" fill="#151a2e"/>
+    <rect width="880" height="252" fill="url(#water)"/>
+    <rect width="880" height="252" fill="url(#plankton)"/>
+    <path d="M0 219q150-24 298-3t286-3 296 5v34H0Z" fill="#171d36" opacity=".62"/>
+    <path d="M0 241q150-22 274-5t292-4 314 0v20H0Z" fill="#151a2e"/>
+    <g transform="translate(75 -17) scale(.83)">
     <g fill="none" stroke="#b0d9ff" stroke-width="1.4">
       <g class="bubble" opacity=".5"><circle cx="257" cy="171" r="14"/><circle cx="287" cy="116" r="6"/><circle cx="631" cy="98" r="11"/></g>
       <g class="bubble-slow" opacity=".45"><circle cx="202" cy="214" r="8"/><circle cx="583" cy="223" r="15"/><circle cx="602" cy="188" r="5"/><circle cx="687" cy="168" r="7"/></g>
@@ -52,6 +53,7 @@
       <g class="eyes" fill="#2d294e"><circle cx="417" cy="133" r="5.4"/><circle cx="463" cy="133" r="5.4"/><g fill="#fff"><circle cx="416" cy="131" r="1.5"/><circle cx="462" cy="131" r="1.5"/></g></g>
       <path d="M434 143q6 8 12 0" stroke="#504377" stroke-width="2.4" fill="none" stroke-linecap="round"/>
     </g>
+    </g>
   </g>
-  <path d="M12 1h856l11 11v296l-11 11H12L1 308V12z" fill="none" stroke="#596682"/>
+  <path d="M12 1h856l11 11v228l-11 11H12L1 240V12z" fill="none" stroke="#596682"/>
 </svg>
