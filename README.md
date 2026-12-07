@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/Kxmm04?tab=repositories"><img src="./assets/nav-projects.svg" width="110" alt="Projects" /></a>
-  <a href="https://kxmm04.github.io/Kxmm04/"><img src="./assets/nav-orbit.svg" width="110" alt="Play Orbit Room" /></a>
+  <a href="#jellyfish"><img src="./assets/nav-jelly.svg" width="110" alt="Meet the jellyfish" /></a>
   <a href="#contribution-snake"><img src="./assets/nav-snake.svg" width="110" alt="Find the contribution snake" /></a>
 </p>
 
@@ -12,13 +12,9 @@ Hey, I’m **Kim**. I’m learning frontend development by building small web ex
 
 <picture><img src="./assets/stack.svg" width="342" alt="HTML5, CSS3, JavaScript, Java, Python, PHP, and Flutter" /></picture>
 
-## Orbit Room
+## Jellyfish
 
-<picture><img src="./assets/orbit-preview.svg" width="100%" alt="A blue-violet planet rotates as a small satellite follows its ring." /></picture>
-
-Drag a 3D planet, switch its colors, and collect five stars hidden around it.
-
-<a href="https://kxmm04.github.io/Kxmm04/"><img src="./assets/nav-orbit.svg" width="110" alt="Play Orbit Room" /></a>
+<picture><img src="./assets/jellyfish.svg" width="100%" alt="A smiling lavender jellyfish with pink cheeks floats among bubbles." /></picture>
 
 <a name="dev-notes"></a>
 <picture><img src="./assets/heading-notes.svg" width="490" alt="Dev Notes" /></picture>
