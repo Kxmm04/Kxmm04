@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 44" width="300" height="44">
+  <path d="M8 1h283l8 8v26l-8 8H8l-7-8V9z" fill="#29233c" stroke="#c7b4ff" stroke-opacity=".45"/>
+  <path d="M1 9l7-8v42l-7-8z" fill="#c7b4ff"/>
+  <path d="m5 4-4 4 4 4m6-8 4 4-4 4m-1-9-4 10" transform="translate(19 13)" fill="none" stroke="#c7b4ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="45" y="28" fill="#eef3ff" font-family="system-ui,sans-serif" font-size="17" font-weight="700">Languages</text>
+  <path d="M205 22h61" stroke="#c7b4ff" stroke-opacity=".44" stroke-dasharray="2 5"/>
+  <circle cx="279" cy="22" r="2.5" fill="#c7b4ff"/>
+</svg>
