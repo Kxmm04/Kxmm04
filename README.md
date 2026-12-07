@@ -52,3 +52,5 @@ The two regular logs run first. The promise callback runs next as a microtask, t
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kxmm04/Kxmm04/output/github-contribution-grid-snake.svg" />
   <img src="https://raw.githubusercontent.com/Kxmm04/Kxmm04/output/github-contribution-grid-snake-dark.svg" width="100%" alt="An animated snake collects squares on Kim’s GitHub contribution grid." />
 </picture>
+
+<picture><img src="https://raw.githubusercontent.com/Kxmm04/Kxmm04/output/contribution-stats.svg" width="100%" alt="GitHub contribution stats for the past year: total contributions, active days, and longest streak." /></picture>
