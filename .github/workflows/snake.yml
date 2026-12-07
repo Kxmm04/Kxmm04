@@ -11,8 +11,8 @@ jobs:
         with:
           github_user_name: Kxmm04
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=%23256EB8&color_dots=%23E4E9F4,%23C6CCF5,%239E9BE7,%23786ACB,%234D3E99
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%2385E6FF&color_dots=%231D2840,%233A3E68,%23585492,%23837ACB,%23B9A8FF
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
