@@ -1,11 +1,5 @@
 <picture><img src="./assets/kim-cover.svg" width="100%" alt="Kim · Student and web developer. Animated layers with a code symbol floating over a graphite grid." /></picture>
 
-<p align="left">
-  <a href="https://github.com/Kxmm04?tab=repositories"><img src="./assets/nav-projects.svg" width="110" alt="Projects" /></a>
-  <a href="#jellyfish"><img src="./assets/nav-jelly.svg" width="110" alt="Meet the jellyfish" /></a>
-  <a href="#contribution-snake"><img src="./assets/nav-snake.svg" width="110" alt="Find the contribution snake" /></a>
-</p>
-
 <picture><img src="./assets/heading-about.svg" width="100%" alt="About me" /></picture>
 
 <picture>
