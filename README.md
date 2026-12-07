@@ -1,26 +1,27 @@
-<picture><img src="./assets/kim-cover.svg" width="100%" alt="Kim · Student and web developer. A blue ringed planet against a dark grid." /></picture>
+<picture><img src="./assets/kim-cover.svg" width="100%" alt="Kim · Student and web developer. Animated layers with a code symbol floating over a graphite grid." /></picture>
 
 <p align="center">
-  <a href="https://github.com/Kxmm04?tab=repositories"><img src="./assets/nav-projects.svg" width="126" alt="Projects" /></a>
-  <a href="https://kxmm04.github.io/Kxmm04/"><img src="./assets/nav-orbit.svg" width="126" alt="Play Orbit Room" /></a>
-  <a href="#contribution-snake"><img src="./assets/nav-snake.svg" width="126" alt="Find the contribution snake" /></a>
+  <a href="https://github.com/Kxmm04?tab=repositories"><img src="./assets/nav-projects.svg" width="110" alt="Projects" /></a>
+  <a href="https://kxmm04.github.io/Kxmm04/"><img src="./assets/nav-orbit.svg" width="110" alt="Play Orbit Room" /></a>
+  <a href="#contribution-snake"><img src="./assets/nav-snake.svg" width="110" alt="Find the contribution snake" /></a>
 </p>
 
-## Hey, I’m Kim.
+<picture><img src="./assets/heading-about.svg" width="490" alt="About me" /></picture>
 
-I’m a student exploring frontend development. I like experimenting with layouts and building small interactions that make a page feel alive.
+Hey, I’m **Kim**. I’m learning frontend development by building small web experiments, from page layouts to interactive 3D.
 
 <picture><img src="./assets/stack.svg" width="342" alt="HTML5, CSS3, JavaScript, Java, Python, PHP, and Flutter" /></picture>
 
 ## Orbit Room
 
-<picture><img src="./assets/orbit-preview.svg" width="100%" alt="An animated blue planet spins inside its orbital ring in Orbit Room." /></picture>
+<picture><img src="./assets/orbit-preview.svg" width="100%" alt="A blue-violet planet rotates as a small satellite follows its ring." /></picture>
 
 Drag a 3D planet, switch its colors, and collect five stars hidden around it.
 
-<a href="https://kxmm04.github.io/Kxmm04/"><img src="./assets/nav-orbit.svg" width="126" alt="Play Orbit Room" /></a>
+<a href="https://kxmm04.github.io/Kxmm04/"><img src="./assets/nav-orbit.svg" width="110" alt="Play Orbit Room" /></a>
 
-## Dev notes
+<a name="dev-notes"></a>
+<picture><img src="./assets/heading-notes.svg" width="490" alt="Dev Notes" /></picture>
 
 **Quick JavaScript puzzle** · What order do these lines print?
 
@@ -45,7 +46,8 @@ The two regular logs run first. The promise callback runs next as a microtask, t
 
 </details>
 
-## Contribution snake
+<a name="contribution-snake"></a>
+<picture><img src="./assets/heading-snake.svg" width="490" alt="Contribution Snake" /></picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kxmm04/Kxmm04/output/github-contribution-grid-snake-dark.svg" />
