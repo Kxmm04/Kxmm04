@@ -12,7 +12,7 @@ Hey, I’m **Kim**. I’m learning frontend development by building small web ex
 
 <picture><img src="./assets/stack.svg" width="342" alt="HTML5, CSS3, JavaScript, Java, Python, PHP, and Flutter" /></picture>
 
-## Jellyfish
+<a name="jellyfish"></a>
 
 <picture><img src="./assets/jellyfish.svg" width="100%" alt="A smiling lavender jellyfish with pink cheeks floats among bubbles." /></picture>
 
