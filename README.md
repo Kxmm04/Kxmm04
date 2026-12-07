@@ -8,26 +8,10 @@
 
 <picture><img src="./assets/heading-about.svg" width="100%" alt="About me" /></picture>
 
-<table width="100%">
-  <thead>
-    <tr>
-      <th width="50%" align="left" scope="col"><picture><img src="./assets/about-profile.svg" width="100%" alt="Profile" /></picture></th>
-      <th width="50%" align="left" scope="col"><picture><img src="./assets/about-languages.svg" width="100%" alt="Languages" /></picture></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top">
-        <p><strong>Kim</strong><br />Student &amp; web developer</p>
-        <p><strong>Rajamangala University of Technology Isan</strong><br />Khon Kaen Campus</p>
-      </td>
-      <td valign="top">
-        <p><strong>Web</strong> · HTML, CSS, JavaScript<br /><strong>Programming</strong> · Java, Python, PHP<br /><strong>Framework</strong> · Flutter</p>
-        <picture><img src="./assets/stack.svg" width="176" alt="HTML5, CSS3, JavaScript, Java, Python, PHP, and Flutter" /></picture>
-      </td>
-    </tr>
-  </tbody>
-</table>
+<picture>
+  <source media="(max-width: 540px)" srcset="./assets/about-cards-mobile.svg" />
+  <img src="./assets/about-cards.svg" width="100%" alt="Profile: Kim, student and web developer at Rajamangala University of Technology Isan, Khon Kaen Campus. Languages and framework: HTML, CSS, JavaScript, Java, Python, PHP, and Flutter." />
+</picture>
 
 <a name="jellyfish"></a>
 
